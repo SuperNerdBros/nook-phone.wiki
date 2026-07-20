@@ -2,7 +2,28 @@
 
 All notable updates and fun new features for your NookPhone will be documented right here! Yes, yes!
 
-## [2026-07-18]
+## [2026-07-20] Map App Emoji Repair
+
+### Fixed
+- **Map App Emoji Corruption**: Restored correct building emojis in the Places bar of the Map App (which had display issues showing raw codes like `83cudfdb`). Added backend slash-preservation on database saves and a self-healing client routine to repair existing broken user states on startup.
+
+## [2026-07-19] NookLink Infrastructure Boost
+
+### Changed
+- **Notice Board Redesign**: Replaced the generic horizontal scrollbar with a Switch Board button that launches a full-screen, corkboard-styled Resident Notice Board. Boards are represented as pinned flyer notes with pushpins, custom stamps (Isabelle ribbon, Tom Nook leaf, KK Slider guitar, Blathers owl, island house, etc.), and animated activity indicators.
+- **NookPhone+ Upgrades**: The Premium Upsell Modal now features a sleek new cellular signal icon to better represent your upgraded connection.
+- **Immersion Pricing**: We've updated our premium service displays! All NookPhone+ services are now properly billed in Bells (50,000 Bells) instead of that confusing other currency. Yes, yes!
+- **Species Filter Layout**: Increased the size of emojis in the species filter grid of the Contacts app to `text-4xl` (36px) and reduced column gap spacing to optimize space usage.
+- **Island Status Selection**: Replaced the "Move In / Evict" toggle button with a 3-way segmented radio button style control tracking Resident, Former Resident (Moved Out), and Non-Resident statuses. Updated the quick-action Home icon on the contacts list to display as a green house for active residents, orange house for former residents, and outline house for non-residents.
+
+### Fixed
+- **Quick Settings Updates**: Fixed a lag where toggling 24-Hour Time in settings didn't apply to the status bar and lock screen clocks until the next minute. Clocks now update instantly when settings change.
+- **Letter Compose Reset**: Fixed an issue where the compose letter view did not close/transition after sending a letter. This was caused by the app checking for `result.id` instead of the correct `result.dm_id` returned by the backend REST API.
+- **Bulletin Board Improvements**: We've ironed out a few wrinkles in the Bulletin Board system. Creating new boards and subscribing to updates should now be smoother than a freshly ironed shirt!
+- **Seamless Navigation**: The Bulletin Board app will now automatically whisk you away to your newly created boards instead of dropping you back in the main menu.
+- **Smart Board Selection**: When pinning a new notice, the app will now helpfully pre-select the board you were just looking at.
+
+## [2026-07-18] ABD Service Updates
 
 ### Added
 - **ABD Loan Payments**: Nook Inc. has introduced service fees! Premium NookPhone+ islanders will get a nice 500,000 Bells allowance from Tom Nook, but watch out—your monthly cell phone service bill of 50,000 Bells is due! You'll get friendly reminders from Tom Nook himself if you forget to pay using the new payment screen in the ABD app.
@@ -16,18 +37,18 @@ All notable updates and fun new features for your NookPhone will be documented r
 - **App Fixes**: We've squashed a few pesky bugs in the external apps and Gyroid donation screens to keep your NookPhone running smoother than a freshly caught sea bass!
 - **Best Friends App Icons**: The refresh and close buttons in the Best Friends app were a little hard to see, so we gave them a fresh peach-colored coat of paint. Much better!
 
-## [2026-07-15]
+## [2026-07-15] NookPhone+ Rewards Program
 
 ### Added
-- **NookPhone+ Gamification**:
-  - We've synced your hard-earned Bells with the central Gold Points (GP) system!
-  - You'll now automatically earn XP and rewards as you unlock new DIY recipes, meet new villagers, make best friends, and catch critters! Yes, yes!
-  - These special progression features are exclusive to our wonderful PRO subscribers.
+- **NookPhone+ Rewards**:
+  - We've synced your hard-earned Bells with the central Nook Mileage system!
+  - You'll now automatically earn reward points as you unlock new DIY recipes, meet new villagers, make best friends, and catch critters! Yes, yes!
+  - These special progression features are exclusive to our wonderful NookPhone+ subscribers.
 - **Community Reviews**: The Recycle Box app now features a bustling community review section! See what your fellow islanders think about the latest apps and leave your own star ratings and comments.
 - **Villager Gift Giving**: You can now send gifts to your favorite neighbors directly from the Contacts app! Search for the perfect item, send it over, and see how much they love it with a visual heart rating and a personalized reaction.
-- **Under the Hood**: We've done some major tinkering with the internal wiring (thanks, Cyrus!) to make building and running the NookPhone even smoother for our developers.
+- **Under the Hood**: Our engineers at Nook Inc. (with some help from Cyrus!) have made the NookPhone OS even more robust and reliable.
 
-## [2026-07-10]
+## [2026-07-10] Nook Shopping Expansion
 
 ### Added
 - **Nook Shopping Lists**: You can now organize your Nook Shopping app with dedicated "In Storage", "Wishlist", and "For Trade" lists. Keep track of your growing collection and order directly from the catalog using Bells!
@@ -40,13 +61,13 @@ All notable updates and fun new features for your NookPhone will be documented r
 - **Catalog Speed Boost**: We've optimized how the Nook Shopping catalog loads, making browsing your daily items faster than ever!
 
 ### Fixed
-- **Svelte 5 Magic**: Squashed some bugs related to our new Svelte 5 upgrade in the DIY Recipes app.
+- **DIY Recipes Polish**: Swept up some leftover sawdust in the DIY Recipes app to ensure your crafting experience is top-notch!
 
-## [2026-07-05]
+## [2026-07-05] NookPhone OS Launch!
 
 ### Added
 - **NookPhone+ App Access**: Everyone can now install third-party apps, but you'll need a NookPhone+ subscription to open them! Apps you can't access will have a little lock icon, and tapping them will let you know how to upgrade.
-- **Search & Discovery**: Our resident data-miners (looking at you, Blathers!) have optimized how the NookPhone OS communicates with the outside world, making it much easier for search engines to find all the amazing apps available.
+- **Search & Discovery**: Our resident data-miners (looking at you, Blathers!) have optimized how the NookPhone OS communicates with the outside world, making it much easier to find all the amazing apps available.
 - **Privacy & Terms Apps**: We care about your privacy! We've added dedicated Privacy Policy and Terms of Service apps with all the cozy details on how we handle your passport info, inventory, and chat logs. Free and PRO accounts have slightly different backup features, so be sure to give it a read!
 - **Default NookOS Apps**: Your NookPhone now comes pre-loaded with all 17 essential apps right out of the box, including Camera, Nook Miles, Critterpedia, DIY Recipes, Nook Shopping, and more! Plus, you can now rate and review these apps in the Recycle Box directory.
 - **Critterpedia Web App**: The incredible ACNH Critterpedia is now officially listed in the app directory!
